@@ -1,0 +1,67 @@
+// font-family
+// @font-face {
+//     font-family: beba;
+//     src: url(/assets/BebasNeue-Regular.ttf);
+// }
+
+@font-face {
+    font-family: poppins;
+    src: url(/assets/poppins.regular.ttf);
+}
+
+@font-face {
+    font-family: instrument;
+    src: url(/assets/InstrumentSerif-Regular.ttf);
+}
+
+@font-face {
+    font-family: oswald;
+    src: url(/assets/Oswald-VariableFont_wght.ttf);
+}
+
+:root {
+    /* colors */
+    --white: #FFFEFB;
+    --lt-blue: #C0DBFF;
+    --med-blue: #A2C9FC;
+    --blue: #2A2857;
+    --gold: #FFB500;
+    --orange: #FF7F31;
+    --lt-cream: #FBF9EB;
+    --violet: #DAAEEA;
+
+    // font-family
+    --poppins-font: poppins;
+    // --beba-font: beba;
+    --instru-font: instrument;
+    --oswald-font: oswald;
+
+    // font-sizes
+    --1-t-1p5: clamp(1rem, 0.852rem + 0.74vw, 1.5rem);
+    --1p5-t-2p5: clamp(1.5rem, 1.204rem + 1.48vw, 2.5rem);
+    --0p85-t-1p3: clamp(0.85rem, 0.717rem + 0.67vw, 1.3rem);
+    --2p5-t-3p5: clamp(2.5rem, 2.204rem + 1.48vw, 3.5rem);
+    --1p6-t-3: clamp(1.6rem, 1.185rem + 2.07vw, 3rem);
+
+    // heading
+    --3p5-t-5p8: clamp(3.5rem, 2.819rem + 3.41vw, 5.8rem);
+    --3-t-5: clamp(3rem, 2.407rem + 2.96vw, 5rem);
+    // line-height
+    --3p5-t-6: clamp(3.5rem, 2.67rem + 4.15vw, 6.3rem);
+
+    // clamp(3.5rem, 2.611rem + 4.44vw, 6.5rem)
+    --5-t-10: clamp(5rem, 3.519rem + 7.41vw, 10rem);
+
+    --4p5-t-7: clamp(4.5rem, 3.759rem + 3.7vw, 7rem);
+    
+    --2-t-3p4: clamp(2rem, 1.585rem + 2.07vw, 3.4rem);
+    --op8-t-1: clamp(0.8rem, 0.741rem + 0.3vw, 1rem);
+    --2p3-t-4: clamp(2.3rem, 1.796rem + 2.52vw, 4rem);
+    --1-t-2: clamp(1rem, 0.704rem + 1.48vw, 2rem);
+    --1p5-t-2: clamp(1.5rem, 1.352rem + 0.74vw, 2rem);
+
+    // section-title
+    --2-t-3p5: clamp(2rem, 1.556rem + 2.22vw, 3.5rem);
+}
+
+

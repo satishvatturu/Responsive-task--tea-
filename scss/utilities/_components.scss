@@ -1,0 +1,47 @@
+@use "./variables";
+
+// button
+@mixin button-style ($textColor, $bgColor, $btnBColor) {
+    font-family: var(--poppins-font);
+    padding: 0.8rem 4rem;
+    background-color: $bgColor;
+    color: $textColor;
+    border: 0.1rem solid $btnBColor;
+    border-radius: 3rem;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+// underline
+@mixin underline {
+    &::after {
+        content: "";
+        width: 0%;
+        height: 0.15rem;
+        background-color: black;
+        position: absolute;
+        bottom: -10%;
+        left: 0;
+        transition: width 0.2s linear;
+    }
+
+    &:hover::after {
+        width: 100%;
+    }
+}
+
+// section-title-style
+@mixin titleStyle ($bgColor) {
+    font-family: var(--oswald-font);
+    font-size: var(--2-t-3p5);
+    font-weight: 500;
+    padding: 0.5rem 0.5rem;
+    background-color: $bgColor;
+    border: 0.1rem solid black;
+    line-height: 1;
+    border-radius: 0.5rem;
+    transform: rotate(-2deg);
+    width: fit-content;
+    text-transform: uppercase;
+}

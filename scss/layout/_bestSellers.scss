@@ -1,0 +1,180 @@
+@use "../utilities/variables";
+@use "../utilities/media";
+@use "../utilities/components";
+
+.best-seller {
+    width: 100%;
+    min-height: 150vh;
+    background-color: var(--lt-cream);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: var(--2-t-3p4);
+    border-bottom: 0.15rem solid black;
+
+    .seller-main {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+
+        h2 {
+            font-size: var(--3p5-t-5p8);
+            font-weight: 400;
+            font-family: var(--instru-font);
+            line-height: var(--3p5-t-6);
+            // margin-bottom: var(--1p6-t-3);
+        }
+    }
+
+    .seller-bottom {
+        width: 100%;
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        .seller-bottom-title {
+            // display: flex;
+            // justify-content: center;
+            // align-items: center;
+            p {
+                @include components.titleStyle (var(--violet));
+            }
+        }
+
+        .seller-card-container {
+            margin-block: var(--1-t-2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+
+            .seller-card {
+                flex: 1 1 18rem;
+                max-width: 20rem;
+                height: 38rem;
+                // height: auto;
+                // background-color: green;
+
+                .img-container {
+                    flex: 2;
+                    position: relative;
+                    background-color: #C1EE91;
+                    border: 0.1rem solid black;
+                    border-radius: 0.5rem;
+
+                    img {
+                        width: 100%;
+                        height: 25rem;
+                        object-fit: cover;
+                        display: block;
+                        // background-color: red;
+                        position: relative;
+                        cursor: pointer;
+                        transition: transform 0.4s ease;
+
+                        &:hover {
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    .product-title {
+                        font-family: var(--oswald-font);
+                        font-size: 1.25rem;
+                        font-weight: 500;
+                        text-transform: uppercase;
+                        padding: 0.3rem;
+                        background-color: var(--white);
+                        border: 0.1rem solid black;
+                        width: fit-content;
+                        line-height: 1;
+                        border-radius: 0.3rem;
+                        position: absolute;
+                        top: 5%;
+                        left: 5%;
+                    }
+
+                    .product-price {
+                        font-family: var(--poppins-font);
+                        font-size: 0.88rem;
+                        position: absolute;
+                        top: 4.6%;
+                        right: 5%;
+                    }
+
+                    .product-add-btn {
+                        position: absolute;
+                        bottom: 5%;
+                        right: 5%;
+                        font-family: var(--poppins-font);
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: space-around;
+                        gap: 0.3rem;
+                        border: 0.1rem solid black;
+                        background-color: var(--white);
+                        width: fit-content;
+                        padding: 0.5rem 0.5rem 0.3rem 0.5rem;
+                        border-radius: 0.5rem;
+                        font-size: 0.9rem;
+                        cursor: pointer;
+                        transition: all 0.4s ease;
+
+                        &:hover {
+                            background-color: var(--blue);
+                            color: var(--white);
+                            border: 0.1rem solid transparent;
+                        }
+                    }
+                }
+
+                .product-info {
+                    flex: 1;
+                    padding-block: 1.3rem;
+
+                    .product-name {
+                        font-family: var(--instru-font);
+                        font-size: 1.5rem;
+                        margin-bottom: 1rem;
+                    }
+
+                    .product-price {
+                        font-family: var(--poppins-font);
+                        font-size: 0.88rem;
+                        margin-bottom: 0.8rem;
+                    }
+
+                    .product-desc {
+                        font-family: var(--poppins-font);
+                        font-size: 0.88rem;
+                    }
+                }
+            }
+        }
+
+        .seller-line {
+            width: 3rem;
+            height: 0.12rem;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            @include components.button-style(var(--white), var(--blue), transparent);
+
+            &:hover {
+                background-color: var(--white);
+                color: black;
+                border: 1px solid black;
+            }
+        }
+    }
+}

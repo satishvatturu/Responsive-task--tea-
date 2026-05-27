@@ -1,0 +1,84 @@
+@use "../layout/nav";
+@use "../utilities/components";
+@use "../utilities/media" as *;
+
+main {
+    width: 100%;
+    position: relative;
+    min-height: 93vh;
+    background-image: url(/assets/images/main-img.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 1.3rem 0 2.6rem 0;
+    border-bottom: 0.1rem solid black;
+    // display: flex;
+    // flex-direction: column;
+    // justify-content: space-between;
+    // overflow: visible;
+    @include maxw-1050 {
+        background-image: url(/assets/images/main-img-2.png);
+    }
+
+
+    .hero-section {
+        width: 34%;
+        padding-inline: var(--2-t-3p4);
+        color: var(--white);
+        position: absolute;
+        bottom: 8%;
+        left: 0;
+
+        @include maxw-1050 {
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: var(--3p5-t-5p8);
+            font-weight: 400;
+            font-family: var(--instru-font);
+            line-height: var(--3p5-t-6);
+            margin-bottom: 0.7rem;
+        }
+
+        p {
+            font-family: var(--poppins-font);
+            font-size: var(--op8-t-1);
+            margin-bottom: var(--1-t-2);
+        }
+
+        button {
+            @include components.button-style (var(--white), var(--blue), transparent);
+
+            &:hover {
+                background-color: var(--white);
+                color: black;
+                border: 1px solid black;
+            }
+
+            @include maxw-1050 {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    }
+
+    .down-nav-arrow {
+        position: absolute;
+        bottom: -3%;
+        right: 2.5%;
+        width: clamp(2.3rem, 1.944rem + 1.78vw, 3.5rem);
+        height: clamp(2.3rem, 1.944rem + 1.78vw, 3.5rem);
+        background-color: var(--blue);
+        color: var(--white);
+        font-size: clamp(1.3rem, 0.944rem + 1.78vw, 2.5rem);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+    }
+}
+
+

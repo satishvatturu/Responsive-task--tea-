@@ -1,0 +1,106 @@
+@use "../utilities/components";
+@use "../utilities/media" as *;
+@use "../utilities/variables";
+
+.discover {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--lt-cream);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--2p3-t-4);
+    padding: var(--2-t-3p4);
+
+    .discover-top {
+        width: 60%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+
+        @include maxw-610 {
+                width: 100%;
+            }
+
+        p {
+            @include components.titleStyle(var(--orange));
+            margin-bottom: 2rem;
+        }
+
+        h3 {
+            font-family: var(--instru-font);
+            font-weight: 400;
+            font-size: var(--2p3-t-4);
+            line-height: clamp(2.3rem, 1.619rem + 3.41vw, 4.6rem);
+            margin-bottom: var(--1p6-t-3);
+        }
+
+        input {
+            width: 25rem;
+            padding: var(--1-t-1p5) var(--1p5-t-2p5);
+            border: 0.1rem solid #1f1f1f;
+            border-radius: 1.2rem;
+            background-color: transparent;
+            font-family: var(--instru-font);
+            font-size: var(--1-t-2);
+            color: #8f8a80;
+            outline: none;
+
+            &::placeholder {
+                color: #9b9489;
+                font-family: var(--instru-font);
+            }
+
+            @include maxw-610 {
+                width: 100%;
+            }
+        }
+    }
+
+    .discover-bottom {
+        width: 60%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+
+        @include maxw-610 {
+                width: 100%;
+            }
+
+        .small-desc {
+            font-family: var(--poppins-font);
+            font-size: var(--op8-t-1);
+            margin-bottom: var(--1-t-2);
+            text-transform: uppercase;
+        }
+
+        .item-list {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+
+            p {
+                font-family: var(--instru-font);
+                font-size: var(--1p5-t-2);
+                line-height: 1;
+                padding: 0.5rem 1rem;
+                background-color: #DAEAFF;
+                border-radius: 0.7rem;
+                border: 0.1rem solid black;
+                cursor: pointer;
+
+                &:hover {
+                    background-color: #91b6e8;
+                }
+            }
+        }
+    }
+}
