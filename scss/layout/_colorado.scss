@@ -26,6 +26,7 @@
         top: -4%;
         overflow: hidden;
         cursor: pointer;
+        border: 0.1rem solid black;
 
         @include maxw-610 {
             top: -1%;
@@ -97,6 +98,10 @@
             color: var(--white);
             background-color: var(--blue);
             border: 0.1rem solid transparent;
+        }
+
+        @include maxw-610 {
+            width: 100%;
         }
     }
 

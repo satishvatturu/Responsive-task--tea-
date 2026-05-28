@@ -79,6 +79,18 @@ main {
         align-items: center;
         cursor: pointer;
     }
+
+    .bot {
+        img {
+            height: clamp(2.9rem, 2.238rem + 3.31vw, 3.5rem);
+            object-fit: cover;
+            display: block;
+            position: fixed;
+            bottom: 2%;
+            left: 1%;
+            z-index: 1000;
+        }
+    }
 }
 
 
